@@ -6,6 +6,7 @@
 - Enh #277: Update `yiisoft/data` requirement from `^1.0.1` to `^2.0.0` (@vjik)
 - Enh #279: Update Composer development dependencies (@vjik)
 - Enh #295: Remove `roave/infection-static-analysis-plugin` dependency (@vjik)
+- Enh #297, #299, #305: Update Composer dependencies (@vjik)
 
 ## 1.4.0 April 12, 2026
 
